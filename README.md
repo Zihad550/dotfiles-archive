@@ -11,6 +11,7 @@ keeps the files' original repository paths, so scripts still name paths such as
 | --- | --- |
 | `alpine-setup/` | A minimal Alpine server with a UFW firewall. |
 | `arch-gnome-setup/` | GNOME on Arch, and its removal. |
+| `claude-experiment-agents/` | Retired `experiment-codex`, `experiment-codex-review`, and `experiment-opencode` Claude Code relay agents (`claude/.claude/agents/`). |
 | `devcontainer/` | The DevPod devcontainer image, its dotfile links, and the `devup` shell function. |
 | `fedora-setup/` | The Fedora workstation target. |
 | `gh-dash/` | The gh-dash GitHub dashboard: its config (dotfiles `gh-dash/`) and arch-devbox's `setup-github-cli`, which only installed it. |
