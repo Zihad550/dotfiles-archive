@@ -16,7 +16,9 @@ keeps the files' original repository paths, so scripts still name paths such as
 | `fedora-setup/` | The Fedora workstation target. |
 | `gh-dash/` | The gh-dash GitHub dashboard: its config (dotfiles `gh-dash/`) and arch-devbox's `setup-github-cli`, which only installed it. |
 | `opencode-legacy-config/` | OpenCode's old commands, `deep-thinker` and `review` agents, the `block-npm`, `env-protection` and `notification` plugins, and the `opencode.jsonc` with its turned-off MCP servers, Warp plugin and provider notes, replaced by a setup that mirrors Claude Code. |
+| `handoff-skills/` | The `herdr-handoff` (new agent in a Herdr tab with a context file) and `codex-handoff` (resume a Codex session from its transcript) skills from [skills](https://github.com/Zihad550/skills) (`skills/`). Replaced by mattpocock's `handoff`. |
 | `herdr-notification-toggle/` | `df-herdr-toggle-notifications` and its test: Herdr's `prefix+comma` key rewrote `[ui.toast]` and `[ui.sound]` in its config and reloaded the server. |
+| `ralph-loop-implement/` | The `ralph-loop-implement` skill from [skills](https://github.com/Zihad550/skills) (`skills/ralph-loop-implement/`), which sent ready GitHub issues to OpenCode's `implement-issue` command. Replaced by mattpocock's `implement` and `implement-spec`. |
 | `rofi-launcher-predecessor/` | The rofi launcher and its scripts, replaced by the Quickshell launcher. |
 | `rootful-docker/` | Rootful Docker and its UFW rules, replaced by rootless Docker (#95). |
 | `tmux/` | tmux configuration, replaced by Herdr. |
